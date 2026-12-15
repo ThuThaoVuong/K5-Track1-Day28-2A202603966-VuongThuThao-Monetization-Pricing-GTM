@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Vương Thu Thảo
+- Mã học viên: 2A202603966
+- Lớp: Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Trung tâm tiếng Anh trả phí 8.000đ cho mỗi hội thoại tư vấn được AI xử lý hoàn tất, không tính ca chuyển tư vấn viên.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có; chi phí dự kiến 1.820,66đ/job, giá bán 8.000đ/job và biên lãi gộp 77,24% trước chia đối tác.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tiếp cận qua EduManager với tệp giả định 1.200 trung tâm; AI chỉ trả lời từ dữ liệu được duyệt, ca khó chuyển người và có báo cáo vận hành.
 
 | Phần | Ở đâu |
 |---|---|
@@ -113,11 +113,13 @@ flowchart LR
 
 ## 2. Test người lạ
 
-Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
+Đưa ONE-PAGER cho một bạn cùng lớp đọc trong 2 phút. Sau khi đọc, bạn được yêu cầu giải thích lại sản phẩm, mô hình tính phí, hiệu quả kinh tế và kênh tiếp cận khách hàng.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| 8.000đ được tính cho mỗi tin nhắn hay mỗi cuộc hội thoại? | Bổ sung định nghĩa rõ một hội thoại hoàn thành: AI tự xử lý xong nhu cầu tư vấn, không cần nhân viên tiếp nhận; một hội thoại chỉ được tính phí một lần. |
+| Làm sao biết mỗi hội thoại có lãi khi giá bán là 8.000đ? | Làm nổi bật chi phí mỗi hội thoại hoàn thành là 1.820,66đ, giá bán 8.000đ và biên lãi gộp 77,24% trước chia doanh thu cho đối tác. |
+| Vì sao chọn EduManager thay vì tự tìm trung tâm để bán? | Bổ sung lý do EduManager có tệp giả định 1.200 trung tâm, giúp tiếp cận khách hàng mục tiêu nhanh hơn; đồng thời nêu rõ tỷ lệ chia doanh thu 30% và biên lãi gộp dự kiến còn 67,49% sau chia. |
